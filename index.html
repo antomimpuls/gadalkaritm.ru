@@ -11,8 +11,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+SC:wght@600;700&family=Fira+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <script>
 const SITE_SETTINGS = {
-  'phoneNumber': '+79034724008',
-  'psychicName': 'Раиса',
+  'phoneNumber': '+79036728688',
+  'psychicName': 'Нина',
   'city': 'Краснодар',
   'address': 'г. Москва, ул. Северная, д. 324, офис 45',
   'enableRedirect': false,
@@ -20,8 +20,8 @@ const SITE_SETTINGS = {
   'redirectDelaySeconds': 15,
   'siteUrl': 'https://gadalkaritm.ru/',
   'whatsappMessage': 'Здравствуйте, хочу обратиться к вам за помощью.',
-  'telegramEnabled': 1,
-  'telegramNickname': 'TTaro_08',
+  'telegramEnabled': true,
+  'telegramNickname': 'NineMag7771',
   'yandexMetrikaId': '113084642',
   'psychicImageURL': 'https://gadalkaritm.ru/photo-659dfbb813b3439f9575c6133a0495c2.jpg',
   'workingHours': 'ежедневно 08:30-21:30',
@@ -30,16 +30,16 @@ const SITE_SETTINGS = {
   'maxEnabled': false,
   'maxUrl': ""
 };
-const PSYCHIC_NAME=SITE_SETTINGS.psychicName||'Раиса';
+const PSYCHIC_NAME=SITE_SETTINGS.psychicName||'Нина';
 const PHONE_DIGITS=(SITE_SETTINGS.phoneNumber||'').replace(/\D/g,'');
 const WHATSAPP_MESSAGE=PSYCHIC_NAME ? `Здравствуйте, ${PSYCHIC_NAME}! Хочу обратиться к вам за помощью.` : 'Здравствуйте, хочу обратиться к вам за помощью.';
 const ENCODED_MESSAGE=encodeURIComponent(WHATSAPP_MESSAGE);
-const WA_URL=PHONE_DIGITS?`https://wa.me/${PHONE_DIGITS}?text=${ENCODED_MESSAGE}`:'';
-const FALLBACK_WA_URL=PHONE_DIGITS?`https://wa.me/${PHONE_DIGITS}`:'https://wa.me/79614073808';
+const WA_URL="https://wa.me/79036728688?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%9D%D0%B8%D0%BD%D0%B0%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%80%D0%B0%D1%82%D0%B8%D1%82%D1%8C%D1%81%D1%8F%20%D0%BA%20%D0%B2%D0%B0%D0%BC%20%D0%B7%D0%B0%20%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D1%8C%D1%8E.";
+const FALLBACK_WA_URL="https://wa.me/79036728688?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%9D%D0%B8%D0%BD%D0%B0%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%80%D0%B0%D1%82%D0%B8%D1%82%D1%8C%D1%81%D1%8F%20%D0%BA%20%D0%B2%D0%B0%D0%BC%20%D0%B7%D0%B0%20%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D1%8C%D1%8E.";
 const TARGET_WA_URL=WA_URL||FALLBACK_WA_URL;
 const TELEGRAM_ENABLED=Number(SITE_SETTINGS.telegramEnabled||0)===1;
 const TELEGRAM_NICKNAME=(SITE_SETTINGS.telegramNickname||'').replace(/^@+/,'');
-const TELEGRAM_URL=TELEGRAM_ENABLED&&TELEGRAM_NICKNAME?`https://t.me/${TELEGRAM_NICKNAME}?text=${ENCODED_MESSAGE}`:'';
+const TELEGRAM_URL="https://t.me/NineMag7771?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%9D%D0%B8%D0%BD%D0%B0%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%80%D0%B0%D1%82%D0%B8%D1%82%D1%8C%D1%81%D1%8F%20%D0%BA%20%D0%B2%D0%B0%D0%BC%20%D0%B7%D0%B0%20%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D1%8C%D1%8E.";
 
 const SITE_STATS_TRACKER_CONFIG = {
     projectUrl: "https://stats.vulkanblok.ru",
@@ -1024,12 +1024,13 @@ body .contact-list a:is(#contactWa,#contactTg,#contactMax,#contactPhone,#contact
  body .sticky-messengers.sticky-messengers:not(.is-open)>.btn:is(.btn-wa,.btn-tg){padding-inline:6px!important;gap:4px!important}
 }
 </style>
+<!-- nav-a166506cbb 1d846e60661f -->
 </head>
 <body>
 
 <div class="sticky-messengers" id="stickyMessengers">
-<a data-msg-url="https://wa.me/79614073808" class="btn btn-wa" target="_blank" rel="noopener" data-wa="true">Написать в WhatsApp</a>
-<a data-msg-url="https://t.me/anna_more_magic" class="btn btn-tg" target="_blank" rel="noopener" data-telegram="true">Написать в Telegram</a>
+<a data-msg-url="https://wa.me/79036728688" class="btn btn-wa" target="_blank" rel="noopener" data-wa="true">Написать в WhatsApp</a>
+<a data-msg-url="https://t.me/NineMag7771" class="btn btn-tg" target="_blank" rel="noopener" data-telegram="true">Написать в Telegram</a>
 </div>
 
 <section class="hero">
@@ -1047,8 +1048,8 @@ body .contact-list a:is(#contactWa,#contactTg,#contactMax,#contactPhone,#contact
 <div class="trust-item"><span style="font-size:1.5rem">📱</span><span style="font-size:0.85rem;font-weight:600">Поддержка каждый день</span></div>
         </div>
         <div class="hero-cta">
-        <a data-msg-url="https://wa.me/79614073808" class="btn btn-wa" target="_blank" rel="noopener" data-wa="true">Написать в WhatsApp</a>
-        <a data-msg-url="https://t.me/anna_more_magic" class="btn btn-tg" target="_blank" rel="noopener" data-telegram="true">Написать в Telegram</a>
+        <a data-msg-url="https://wa.me/79036728688" class="btn btn-wa" target="_blank" rel="noopener" data-wa="true">Написать в WhatsApp</a>
+        <a data-msg-url="https://t.me/NineMag7771" class="btn btn-tg" target="_blank" rel="noopener" data-telegram="true">Написать в Telegram</a>
         </div>
         </div>
         <div>
@@ -1448,7 +1449,7 @@ body .contact-list a:is(#contactWa,#contactTg,#contactMax,#contactPhone,#contact
         <p>ОГРНИП: 325774600019856</p>
         <p>ИНН: 773401256734</p>
         <p>Адрес: 123112, г. Москва, Пресненская наб., д. 8, офис 1205</p>
-        <p>Телефон: +7 (961) 407-38-08</p>
+        <p>Телефон: +7 (903) 672-86-88</p>
         <p>Email: info@gadalkaritm.ru</p>
         </div>
         <p style="font-size:0.9rem;color:#bdb2ae;font-style:italic;margin-bottom:30px">Дата последнего обновления: 5 ноября 2025 года</p>
@@ -1483,7 +1484,7 @@ body .contact-list a:is(#contactWa,#contactTg,#contactMax,#contactPhone,#contact
 <p>Пишите на контактный email, указанный ниже.</p>
         <h2>8. Контактная информация</h2>
         <div class="company-info">
-        <p>Телефон: <a href="tel:+7 (961) 407-38-08" style="color:#937449;text-decoration:none">+7 (961) 407-38-08</a></p>
+        <p>Телефон: <a href="tel:+79036728688" style="color:#937449;text-decoration:none">+7 (903) 672-86-88</a></p>
         <p>Email: <a href="mailto:info@gadalkaritm.ru" style="color:#937449;text-decoration:none">info@gadalkaritm.ru</a></p>
         <p>Сайт: <a href="https://gadalkaritm.ru/" style="color:#937449;text-decoration:none" target="_blank">https://gadalkaritm.ru</a></p>
         </div>
@@ -1760,7 +1761,7 @@ function replaceNamePlaceholders(name){
 }
 
 function setImagesAndTexts(){
-    const psychicName = SETTINGS.psychicName || 'Раиса';
+    const psychicName = SETTINGS.psychicName || 'Нина';
     replaceNamePlaceholders(psychicName);
     const heroName = document.getElementById('heroName');
     if (heroName) {
